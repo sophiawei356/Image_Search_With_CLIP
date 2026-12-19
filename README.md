@@ -2,8 +2,6 @@
 
 A modular Python machine learning project implementing a **multimodal image search engine** (text-to-image and image-to-image) and **zero-shot classifier** using OpenAI CLIP on the Tiny-ImageNet validation dataset.
 
-Converted from the Jupyter notebooks in [`HW3/`](HW3/) (which remain intact as reference).
-
 ## Project Structure
 
 ```text
@@ -19,10 +17,9 @@ Converted from the Jupyter notebooks in [`HW3/`](HW3/) (which remain intact as r
 │   ├── visualization.py             # Sample grids, search result panels, and confusion matrix plots
 │   ├── cli.py                       # CLI subcommands: extract, evaluate, search-text, search-image, demo
 │   └── __main__.py                  # Supports `python -m src`
-├── tests/
-│   ├── test_config.py               # Config preset, validation, and CLI parsing tests
-│   └── test_pipeline.py             # Mocked end-to-end tests for data, encoder, evaluation, search, and plots
-└── HW3/                             # Original homework notebooks and notebook tests
+└── tests/
+    ├── test_config.py               # Config preset, validation, and CLI parsing tests
+    └── test_pipeline.py             # Mocked end-to-end tests for data, encoder, evaluation, search, and plots
 ```
 
 ## Presets
